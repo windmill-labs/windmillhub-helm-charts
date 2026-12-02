@@ -2,6 +2,25 @@ apiVersion: v1
 entries:
   windmill-hub:
   - apiVersion: v2
+    appVersion: 2.26.0
+    created: "2026-12-02T09:29:41.338723353Z"
+    dependencies:
+    - condition: postgresql.enabled
+      name: postgresql
+      repository: https://charts.bitnami.com/bitnami
+      version: 12.3.1
+    description: Helm chart for deploying the Windmill Hub
+    digest: 0a6c37892c5f9d11d4ef6ff49d2eb491b12dddbcceb8d6f8dc8fd6369a71255e
+    maintainers:
+    - email: support@windmill.dev
+      name: Windmill Labs
+      url: https://windmill.dev
+    name: windmill-hub
+    type: application
+    urls:
+    - https://github.com/windmill-labs/windmillhub-helm-charts/releases/download/windmill-hub-0.1.75/windmill-hub-0.1.75.tgz
+    version: 0.1.75
+  - apiVersion: v2
     appVersion: 2.25.0
     created: "2026-11-26T18:03:15.58202513Z"
     dependencies:
@@ -1062,4 +1081,4 @@ entries:
     urls:
     - https://github.com/windmill-labs/windmillhub-helm-charts/releases/download/windmill-hub-0.1.2/windmill-hub-0.1.2.tgz
     version: 0.1.2
-generated: "2026-11-26T18:03:15.582147652Z"
+generated: "2026-12-02T09:29:41.338852027Z"
