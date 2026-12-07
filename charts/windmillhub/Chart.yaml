@@ -7,7 +7,7 @@ maintainers:
     email: support@windmill.dev
     url: https://windmill.dev
 version: 0.1.75
-appVersion: "2.26.0"
+appVersion: "2.27.0"
 dependencies:
   - condition: postgresql.enabled
     name: postgresql
