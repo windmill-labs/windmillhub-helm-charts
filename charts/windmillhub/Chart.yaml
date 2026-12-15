@@ -6,8 +6,8 @@ maintainers:
   - name: Windmill Labs
     email: support@windmill.dev
     url: https://windmill.dev
-version: 0.1.77
-appVersion: "2.29.0"
+version: 0.1.78
+appVersion: "2.30.0"
 dependencies:
   - condition: postgresql.enabled
     name: postgresql
